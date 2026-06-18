@@ -1,0 +1,5 @@
+deepgram_key.txt
+usage.json
+transcriptions/
+__pycache__/
+*.pyc
